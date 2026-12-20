@@ -1,0 +1,16 @@
+# [Playlist Name] starts a new playlist. Songs go under it, one per line:
+# Title | URL to a .dfpwm file
+
+[Chill]
+Remember | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Remember.dfpwm
+Boston | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Boston.dfpwm
+
+[Memes]
+Rick Roll | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/RICK_ROLL.dfpwm
+
+[Brainrot]
+Huss Huss Huss Funk | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/HUSS_HUSS_HUSS_FUNK.dfpwm
+Tralalero Tralala | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/TRALALERO_TRALALA.dfpwm
+Tung Tung Tung Sahur | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Tung_Tung_Tung_Sahur.dfpwm
+Ballerina Cappuccina | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Ballerina_Cappuccina.dfpwm
+Brainrot Song | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Brainrot_song.dfpwm
