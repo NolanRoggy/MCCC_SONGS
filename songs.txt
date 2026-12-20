@@ -14,3 +14,6 @@ Tralalero Tralala | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main
 Tung Tung Tung Sahur | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Tung_Tung_Tung_Sahur.dfpwm
 Ballerina Cappuccina | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Ballerina_Cappuccina.dfpwm
 Brainrot Song | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/Brainrot_song.dfpwm
+
+[Other]
+On Sight | https://raw.githubusercontent.com/NolanRoggy/MCCC_SONGS/main/on_sight.dfpwm
